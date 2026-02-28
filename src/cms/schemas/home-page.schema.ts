@@ -1,0 +1,61 @@
+import type { CmsDocumentSchema } from "@/cms/schema-types";
+
+export const homePageSchema: CmsDocumentSchema = {
+  name: "homePage",
+  title: "Home Page",
+  type: "document",
+  description: "Hero, intro, quote, values, and newsletter block content",
+  fields: [
+    { name: "heroEyebrow", title: "Hero Eyebrow", type: "object", required: true },
+    { name: "heroTitle", title: "Hero Title", type: "object", required: true },
+    { name: "heroDescription", title: "Hero Description", type: "object", required: true },
+    { name: "heroCtaLabel", title: "Hero CTA Label", type: "object", required: true },
+    { name: "introTitle", title: "Intro Title", type: "object", required: true },
+    { name: "introDescription", title: "Intro Description", type: "object", required: true },
+    { name: "introButton", title: "Intro Button Label", type: "object", required: true },
+    { name: "quote", title: "Quote", type: "object", required: true },
+    { name: "featuredTitle", title: "Featured Title", type: "object", required: true },
+    {
+      name: "featuredDescription",
+      title: "Featured Description",
+      type: "object",
+      required: true,
+    },
+    {
+      name: "lookbookPreviewTitle",
+      title: "Lookbook Preview Title",
+      type: "object",
+      required: true,
+    },
+    {
+      name: "lookbookPreviewDescription",
+      title: "Lookbook Preview Description",
+      type: "object",
+      required: true,
+    },
+    { name: "valuesTitle", title: "Values Title", type: "object", required: true },
+    { name: "valueCraft", title: "Value Craft", type: "object", required: true },
+    { name: "valueBelarus", title: "Value Belarus", type: "object", required: true },
+    { name: "valueStyle", title: "Value Style", type: "object", required: true },
+    { name: "valueExclusive", title: "Value Exclusive", type: "object", required: true },
+    { name: "newsletterTitle", title: "Newsletter Title", type: "object", required: true },
+    {
+      name: "newsletterPlaceholder",
+      title: "Newsletter Placeholder",
+      type: "object",
+      required: true,
+    },
+    {
+      name: "newsletterButton",
+      title: "Newsletter Button Label",
+      type: "object",
+      required: true,
+    },
+    {
+      name: "heroMedia",
+      title: "Hero Media",
+      type: "image",
+      required: false,
+    },
+  ],
+};
